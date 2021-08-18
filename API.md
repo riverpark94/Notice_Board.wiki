@@ -473,21 +473,6 @@
 
 ### 📭 **DELETE**
 
-- Endpoint : **[DELETE]**   /user/boards/:id `인증`
-- Description: 로그인한 유저가 본인 게시글을 삭제한다.
-- ERROR : 
-- Response Example:
-```js
-{
-	"data": "OK"
-}
-```
-- ERROR : 
-    - 인증 정보가 없을 경우 `401`
-    - 해당 게시물의 작성자가 아닐 경우 `401`
-    - 제목이 30자 넘어갈 경우 `403`
-    - 해당 번호의 게시물이 없을 경우 `404`
-***
 - Endpoint : **[DELETE]**   /boards/:id `인증`
 - Description: 로그인한 유저가 본인 게시글을 삭제한다.
 - ERROR : 
@@ -749,7 +734,7 @@
 - ERROR : 
     - 인증 정보가 없을 경우 `401`
 
-
+***
 ### 📭 **DELETE**
 
 - Endpoint : **[DELETE]** /boards/:id/comment `인증`

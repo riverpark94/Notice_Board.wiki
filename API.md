@@ -264,17 +264,17 @@
     "user": {
         "nickname": "팬더"
     },
-    "title": "제목입니다2",
+    "title": "제목입니다1",
     "likes": 0,
     "createdAt": "2021-08-01T06:02:00.000Z"
   },
   {
     "id": 1,
-    "userId" : 1,
+    "userId" : 2,
     "user": {
-        "nickname": "팬더"
+        "nickname": "River"
     },
-    "title": "제목입니다",
+    "title": "제목입니다2",
     "likes": 1,
     "createdAt": "2021-08-01T02:02:00.000Z"
   }
@@ -345,7 +345,10 @@
     "title": "제목입니다",
     "content": "내용입니다",
     "likes": 0,
-    "createdAt": "2021-08-01T02:02:00.000Z"
+    "isLike": false,
+    "replys": 0,
+    "createdAt": "2021-08-01T02:02:00.000Z",
+    "reply" :[]
 }
 ```
 
@@ -414,9 +417,9 @@
 
 ***
 
-- Endpoint : **[Update]**   /boards:id/update `인증`
+- Endpoint : **[Update]**   /boards/:id/update `인증`
 - Description: 
-    - Users DB에서 데이터를 변경한다.
+    - boards DB에서 데이터를 변경한다.
     - 달린 리플이 없으면 reply에는 빈 배열을 출력한다.
 - Request Example:
 ```js
@@ -509,7 +512,7 @@
 
 # 📃 **Users like Posts**
 
-#### **TABLE : BoardsLike **
+#### **TABLE : BoardsLike**
 
 | Field     | Type         | Null | Key | Default | Extra          |
 | --------- | ------------ | ---- | --- | ------- | -------------- |
@@ -613,7 +616,7 @@
 
 # 📃 **Reply**
 
-#### **TABLE : Reply **
+#### **TABLE : Reply**
 
 | Field     | Type         | Null | Key | Default | Extra          |
 | --------- | ------------ | ---- | --- | ------- | -------------- |
@@ -706,7 +709,7 @@
 
 - Endpoint : **[UPDATE]** /boards/:id/comment `인증`
 - Description:
-    - 특정 게시물에 댓글을 단다.
+    - 특정 게시물에 댓글을 수정한다.
 
 - Request Example:
 ```json
@@ -771,7 +774,7 @@
 
 # 📃 **Users like Replys**
 
-#### **TABLE : ReplysLike **
+#### **TABLE : ReplysLike**
 
 | Field     | Type         | Null | Key | Default | Extra          |
 | --------- | ------------ | ---- | --- | ------- | -------------- |

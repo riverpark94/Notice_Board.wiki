@@ -4,7 +4,9 @@
   - 404 : Not Found
   - 500 : Internal Server Error
 ***
-### **USERS**
+***
+***
+# **USERS**
 
 #### **TABLE : Users**
 
@@ -18,7 +20,7 @@
 | updatedAt | datetime     | NO   |         | NULL    |                |
 
 ***
-
+***
 ### **GET**
 
 - Endpoint : **[GET]**  /user/mypage `인증`
@@ -91,7 +93,7 @@
 
 
 ***
-
+***
 
 ### **DELETE**
 
@@ -120,7 +122,7 @@
 - ERROR : 
     - 인증 정보가 없을 경우 `401`
 ***
-
+***
 
 ### **Update**
 
@@ -152,8 +154,9 @@
 
 ***
 ***
+***
 
-### **BOARD**
+# **BOARD**
 
 #### **TABLE : Boards**
 
@@ -168,7 +171,7 @@
 | createdAt | datetime     | NO   |     | NULL    |                |
 | updatedAt | datetime     | NO   |     | NULL    |                |
 ***
-
+***
 ### **GET**
 
 
@@ -241,7 +244,7 @@
         },
         "content": "댓글입니다2",
         "likes": 0,
-        "isLike": fleas,
+        "isLike": false,
     },
 }
 ```
@@ -315,7 +318,7 @@
         },
         "content": "댓글입니다2",
         "likes": 0,
-        "isLike": fleas,
+        "isLike": false,
     },
 }
 ```
@@ -400,7 +403,7 @@
         },
         "content": "댓글입니다2",
         "likes": 0,
-        "isLike": fleas,
+        "isLike": false,
     },
 }
 ```
@@ -453,7 +456,7 @@
         },
         "content": "댓글입니다2",
         "likes": 0,
-        "isLike": fleas,
+        "isLike": false,
     },
 }
 ```
@@ -593,7 +596,7 @@
         },
         "content": "댓글입니다2",
         "likes": 0,
-        "isLike": fleas,
+        "isLike": false,
     },
 }
 
@@ -686,7 +689,7 @@
         },
         "content": "댓글입니다",
         "likes": 0,
-        "isLike": fleas,
+        "isLike": false,
     }
 }
 
@@ -731,7 +734,7 @@
         },
         "content": "수정된 댓글입니다",
         "likes": 0,
-        "isLike": fleas,
+        "isLike": false,
     }
 }
 

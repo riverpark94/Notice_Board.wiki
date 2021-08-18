@@ -1,1 +1,2 @@
-![게시판](https://user-images.githubusercontent.com/62596637/129842511-760459e0-28d9-4b12-8c9e-c4c0576bc462.png)
+![게시판](https://user-images.githubusercontent.com/62596637/129849019-da398e06-2d1f-4cc5-bda1-428cd8804fd7.png)
+

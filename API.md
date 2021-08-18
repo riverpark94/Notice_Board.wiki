@@ -1,12 +1,12 @@
-# API
+#📜 API
 
 ## Common Error
   - 404 : Not Found
   - 500 : Internal Server Error
+<br>
+<br>
 ***
-***
-***
-# **USERS**
+# 📃 **USERS**
 
 #### **TABLE : Users**
 
@@ -20,8 +20,7 @@
 | updatedAt | datetime     | NO   |         | NULL    |                |
 
 ***
-***
-### **GET**
+### 📬 **GET**
 
 - Endpoint : **[GET]**  /user/mypage `인증`
 - Description: 회원정보
@@ -38,9 +37,8 @@
     - 비밀번호가 틀렸을 경우 `403`
 
 ***
-***
 
-### **POST**
+### 📫 **POST**
 
 - Endpoint : **[POST]** /user/join
 - Description: 유저가 회원가입을 했을 때, 회원정보를 데이터베이스에 저장한다. input 값은 `email, nickname, password`를 받는다. 중복되는 값은 `email`로 구분한다.
@@ -93,9 +91,8 @@
 
 
 ***
-***
 
-### **DELETE**
+### 📭 **DELETE**
 
 - Endpoint : **[DELETE]**   /user/logout `인증`
 - Description: 토큰을 삭제한다.
@@ -122,11 +119,10 @@
 - ERROR : 
     - 인증 정보가 없을 경우 `401`
 ***
-***
 
-### **Update**
+### 📪 **UPDATE**
 
-- Endpoint : **[Update]**   /user/update `인증`
+- Endpoint : **[UPDATE]**   /user/update `인증`
 - Description: Users DB에서 데이터를 변경한다.
 - Request Example:
 ```js
@@ -153,8 +149,6 @@
 
 
 ***
-***
-***
 
 # **BOARD**
 
@@ -170,9 +164,9 @@
 | replys    | int          | NO   |     | NULL    |                |
 | createdAt | datetime     | NO   |     | NULL    |                |
 | updatedAt | datetime     | NO   |     | NULL    |                |
+
 ***
-***
-### **GET**
+### 📬 **GET**
 
 
 - Endpoint : **[GET]**  /user/boards `인증`
@@ -325,7 +319,7 @@
 
 ***
 
-### **POST**
+### 📫 **POST**
 
 - Endpoint : **[POST]** /boards `인증`
 - Description: 게시물을 생성하되, 토크닝 없을 경우 에러 반환
@@ -360,10 +354,10 @@
 ***
 
 
-### **Update**
+### 📪 **UPDATE**
 
 
-- Endpoint : **[Update]**   /user/boards/:id/update `인증`
+- Endpoint : **[UPDATE]**   /user/boards/:id/update `인증`
 - Description: 
     - boards DB에서 데이터를 변경한다.
     - 달린 리플이 없으면 reply에는 빈 배열을 출력한다.
@@ -470,7 +464,7 @@
 ***
 
 
-### **DELETE**
+### 📭 **DELETE**
 
 - Endpoint : **[DELETE]**   /user/boards/:id `인증`
 - Description: 로그인한 유저가 본인 게시글을 삭제한다.
@@ -519,7 +513,7 @@
 | updatedAt | datetime     | NO   |     | NULL    |                |
 
 
-### **GET**
+### 📬 **GET**
 
 - Endpoint : **[GET]** /user/like/`n` `인증`
 - Description:
@@ -558,7 +552,7 @@
 
 ***
 
-### **POST**
+### 📫 **POST**
 
 - Endpoint : **[POST]** /boards/:id/like `인증`
 - Description:
@@ -623,7 +617,7 @@
 | updatedAt | datetime     | NO   |     | NULL    |                |
 
 
-### **GET**
+### 📬 **GET**
 
 - Endpoint : **[GET]** /user/comment `인증`
 - Description:
@@ -653,7 +647,7 @@
 
 ***
 
-### **POST**
+### 📫 **POST**
 
 - Endpoint : **[POST]** /boards/:id/comment `인증`
 - Description:
@@ -698,7 +692,7 @@
     - 인증 정보가 없을 경우 `401`
 ***
 
-### **UPDATE**
+### 📪 **UPDATE**
 
 - Endpoint : **[UPDATE]** /boards/:id/comment `인증`
 - Description:
@@ -743,7 +737,25 @@
     - 인증 정보가 없을 경우 `401`
 
 
-### **Users like Replys**
+### 📭 **DELETE**
+
+- Endpoint : **[DELETE]** /boards/:id/comment `인증`
+- Description: 로그인한 유저가 본인 댓글을 삭제한다.
+- ERROR : 
+- Response Example:
+```js
+{
+	"data": "OK"
+}
+```
+- ERROR : 
+    - 인증 정보가 없을 경우 `401`
+    - 해당 댓글의 작성자가 아닐 경우 `401`
+    - 해당 번호의 게시물에 댓글이 없을 경우 `404`
+
+***
+
+# **Users like Replys**
 
 #### **TABLE : ReplysLike **
 
@@ -756,7 +768,7 @@
 | updatedAt | datetime     | NO   |     | NULL    |                |
 
 
-### **POST**
+### 📫 **POST**
 
 - Endpoint : **[POST]** /boards/:id/comment/like `인증`
 - Description:

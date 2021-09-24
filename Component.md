@@ -1,8 +1,6 @@
 ```
 /
 ├── 📁/server
-│   ├── 📄README.md                      # Notice_Board README./
-├── 📁/server
 │   ├── 📄README.md                      # Notice_Board README.md 파일
 │   ├── 📄index.js                       # node.js로 작성된 웹 서버 진입점
 │   ├── 📄package.json
